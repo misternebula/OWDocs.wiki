@@ -3,39 +3,39 @@ A class that every major astrological object has.
 ### On Awake :
 - Locator.RegisterAstroObject(this)
 
-## OWRigidBody `GetOWRigidBody()`
+## OWRigidBody GetOWRigidBody()
 _Returns the OWRigidBody attached to the AstroObject._
 
-## AstroObject.Type `GetAstroObjectType()`
+## AstroObject.Type GetAstroObjectType()
 _Returns the type of the AstroObject._
 
-## AstroObject.Name `GetAstroObjectName()`
+## AstroObject.Name GetAstroObjectName()
 _Returns the name of the AstroObject._
 
-## string `GetCustomName()`
+## string GetCustomName()
 _Returns the custom name of the AstroObject._
 
-## AstroObject `GetPrimaryBody()`
+## AstroObject GetPrimaryBody()
 
-## void `SetPrimaryBody()`
+## void SetPrimaryBody()
 
-## AstroObject `GetMoon()`
+## AstroObject GetMoon()
 _Gets the AstroObject that is this AstroObject's moon._
 
-## AstroObject `GetSatellite()`
+## AstroObject GetSatellite()
 _Gets the AstroObject that is this AstroObject's satellite._
 
-## Sector `GetRootSector()`
+## Sector GetRootSector()
 
-## GravityVolume `GetGravityVolume()`
+## GravityVolume GetGravityVolume()
 
-## SandLevelController `GetSandLevelController()`
+## SandLevelController GetSandLevelController()
 
-## AstroObject.Type `GetType(AstroObject.Name name)`
+## AstroObject.Type GetType(AstroObject.Name name)
 _Returns the type of the AstroObject based on it's name._
 
-## string `AstroObjectNameToString(AstroObject.Name name)`
+## string AstroObjectNameToString(AstroObject.Name name)
 _Returns the localized string name of the AstroObject from it's name._
 
-## AstroObject.Name `StringIDToAstroObjectName(string str)`
+## AstroObject.Name StringIDToAstroObjectName(string str)
 _Returns an AstroObject's name from it's ID._
