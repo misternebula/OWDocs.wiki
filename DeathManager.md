@@ -1,31 +1,31 @@
 Controls death.
 
-## DeathType `GetDeathType()`
+## [DeathType](https://github.com/misternebula/OWDocs/wiki/DeathType) GetDeathType()
 
-## bool `GetCrackHelmetOnDeath()`
+## bool GetCrackHelmetOnDeath()
 
-## void `ToggleInvincibility()`
+## void ToggleInvincibility()
 
-## bool `IsPlayerDying()`
+## bool IsPlayerDying()
 
-## bool `IsPlayerDead()`
+## bool IsPlayerDead()
 
-## float `GetImpactDeathSpeed()`
+## float GetImpactDeathSpeed()
 
-## void `KillPlayer(DeathType deathType)`
+## void KillPlayer([DeathType](https://github.com/misternebula/OWDocs/wiki/DeathType) deathType)
 _Kills the player in the way given._
 
-## void `SetImpactDeathSpeed()`
+## void SetImpactDeathSpeed()
 
-## void `FinishDeathSequence()`
+## void FinishDeathSequence()
 - _Big Bang - Loads end credits._
 - _Paradox exists? - Destroy timeline._
 - _Timeloop enabled? - Start flashback._
 
-## bool `HasPlayerEscapedTimeLoop()`
+## bool HasPlayerEscapedTimeLoop()
 
-## void `BeginEscapedTimeLoopSequence(bool atQuantumMoon)`
+## void BeginEscapedTimeLoopSequence(bool atQuantumMoon)
 
-## void `FinishEscapeTimeLoopSequence()`
+## void FinishEscapeTimeLoopSequence()
 - _On Quantum Moon? - Quantum Moon death._
 - _Not on Quantum Moon? - Death by space/starvation._
