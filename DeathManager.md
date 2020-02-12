@@ -1,31 +1,31 @@
 Controls death.
 
-## [DeathType](https://github.com/misternebula/OWDocs/wiki/DeathType) GetDeathType()
+## [DeathType](https://github.com/misternebula/OWDocs/wiki/DeathType) _GetDeathType()_
 
-## bool GetCrackHelmetOnDeath()
+## bool _GetCrackHelmetOnDeath()_
 
-## void ToggleInvincibility()
+## void _ToggleInvincibility()_
 
-## bool IsPlayerDying()
+## bool _IsPlayerDying()_
 
-## bool IsPlayerDead()
+## bool _IsPlayerDead()_
 
-## float GetImpactDeathSpeed()
+## float _GetImpactDeathSpeed()_
 
-## void KillPlayer([DeathType](https://github.com/misternebula/OWDocs/wiki/DeathType) deathType)
-_Kills the player in the way given._
+## void _KillPlayer([DeathType](https://github.com/misternebula/OWDocs/wiki/DeathType) deathType)_
+Kills the player in the way given.
 
-## void SetImpactDeathSpeed()
+## void _SetImpactDeathSpeed()_
 
-## void FinishDeathSequence()
-- _Big Bang - Loads end credits._
-- _Paradox exists? - Destroy timeline._
-- _Timeloop enabled? - Start flashback._
+## void _FinishDeathSequence()_
+- Big Bang - Loads end credits.
+- Paradox exists? - Destroy timeline.
+- Timeloop enabled? - Start flashback.
 
-## bool HasPlayerEscapedTimeLoop()
+## bool _HasPlayerEscapedTimeLoop()_
 
-## void BeginEscapedTimeLoopSequence(bool atQuantumMoon)
+## void _BeginEscapedTimeLoopSequence(bool atQuantumMoon)_
 
-## void FinishEscapeTimeLoopSequence()
-- _On Quantum Moon? - Quantum Moon death._
-- _Not on Quantum Moon? - Death by space/starvation._
+## void _FinishEscapeTimeLoopSequence()_
+- On Quantum Moon? - Quantum Moon death.
+- Not on Quantum Moon? - Death by space/starvation.
