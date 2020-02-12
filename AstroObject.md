@@ -38,4 +38,4 @@ _Returns the type of the AstroObject based on it's name._
 _Returns the localized string name of the AstroObject from it's name._
 
 ## AstroObject.Name `StringIDToAstroObjectName(string str)`
-_Returns an AstroObject's name from it's ID.
+_Returns an AstroObject's name from it's ID._
