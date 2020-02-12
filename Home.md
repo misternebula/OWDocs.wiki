@@ -1,4 +1,4 @@
-Welcome to the OWDocs wiki!
+Welcome to the OWDocs!
 
 Try to link all class references to the right class.
 
