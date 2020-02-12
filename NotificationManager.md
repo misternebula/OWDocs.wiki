@@ -1,19 +1,19 @@
 Manages notifications posted to the HUD.
 
-## NotificationManager `SharedInstance` {get; }
-_Get the shared NotificationManager. (Use this for posting to HUD!)_
+## NotificationManager _SharedInstance_ {get; }
+Get the shared NotificationManager. (Use this for posting to HUD!)
 
-## void `RepostNotification(NotificationData data)`
+## void _RepostNotification(NotificationData data)_
 
-## void `PostNotification(NotificationData data, [bool pin = false])`
-_Post notification to HUD. Set `pin` to true to keep notification pinned to HUD._
+## void _PostNotification(NotificationData data, [bool pin = false])_
+Post notification to HUD. Set `pin` to true to keep notification pinned to HUD.
 
-## bool `IsPinnedNotification(NotificationData data)`
-_Returns `true` if a notification is already pinned._
+## bool _IsPinnedNotification(NotificationData data)_
+Returns `true` if a notification is already pinned.
 
-## void `UnpinNotification(NotificationData data)`
-_Unpins the given notification._
+## void _UnpinNotification(NotificationData data)_
+Unpins the given notification.
 
-## void `RegisterNotifiable(INotifiable notifiable)`
+## void _RegisterNotifiable(INotifiable notifiable)_
 
-## void `UnregisterNotifiable(INotifiable notifiable)`
+## void _UnregisterNotifiable(INotifiable notifiable)_
