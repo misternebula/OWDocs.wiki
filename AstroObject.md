@@ -3,39 +3,39 @@ A class that every major astrological object has.
 ### On Awake :
 - Locator.RegisterAstroObject(this)
 
-## OWRigidBody GetOWRigidBody()
-_Returns the OWRigidBody attached to the AstroObject._
+## OWRigidBody _GetOWRigidBody()_
+Returns the OWRigidBody attached to the AstroObject.
 
-## AstroObject.Type GetAstroObjectType()
-_Returns the type of the AstroObject._
+## AstroObject.Type _GetAstroObjectType()_
+Returns the type of the AstroObject.
 
-## AstroObject.Name GetAstroObjectName()
-_Returns the name of the AstroObject._
+## AstroObject.Name _GetAstroObjectName()_
+Returns the name of the AstroObject.
 
-## string GetCustomName()
-_Returns the custom name of the AstroObject._
+## string _GetCustomName()_
+Returns the custom name of the AstroObject.
 
-## AstroObject GetPrimaryBody()
+## AstroObject _GetPrimaryBody()_
 
-## void SetPrimaryBody()
+## void _SetPrimaryBody()_
 
-## AstroObject GetMoon()
-_Gets the AstroObject that is this AstroObject's moon._
+## AstroObject _GetMoon()_
+Gets the AstroObject that is this AstroObject's moon.
 
-## AstroObject GetSatellite()
-_Gets the AstroObject that is this AstroObject's satellite._
+## AstroObject _GetSatellite()_
+Gets the AstroObject that is this AstroObject's satellite.
 
-## Sector GetRootSector()
+## Sector _GetRootSector()_
 
-## GravityVolume GetGravityVolume()
+## GravityVolume _GetGravityVolume()_
 
-## SandLevelController GetSandLevelController()
+## SandLevelController _GetSandLevelController()_
 
-## AstroObject.Type GetType(AstroObject.Name name)
-_Returns the type of the AstroObject based on it's name._
+## AstroObject.Type _GetType(AstroObject.Name name)_
+Returns the type of the AstroObject based on it's name.
 
-## string AstroObjectNameToString(AstroObject.Name name)
-_Returns the localized string name of the AstroObject from it's name._
+## string _AstroObjectNameToString(AstroObject.Name name)_
+Returns the localized string name of the AstroObject from it's name.
 
-## AstroObject.Name StringIDToAstroObjectName(string str)
-_Returns an AstroObject's name from it's ID._
+## AstroObject.Name _StringIDToAstroObjectName(string str)_
+Returns an AstroObject's name from it's ID.
