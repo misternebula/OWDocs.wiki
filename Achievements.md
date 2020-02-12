@@ -1,4 +1,3 @@
-# Achievements
 Manages achievements.
 
 ## Earn(Achievements.Type type)
