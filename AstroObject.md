@@ -1,7 +1,7 @@
 A class that every major astrological object has.
 
 ### On Awake :
-- Locator.RegisterAstroObject(this)
+- [Locator.RegisterAstroObject(this)](https://github.com/misternebula/OWDocs/wiki/Locator#void-registerastroobjectastroobject-astroobject)
 
 ## OWRigidBody _GetOWRigidBody()_
 Returns the OWRigidBody attached to the AstroObject.
