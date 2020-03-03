@@ -1,0 +1,33 @@
+This is a list of unused / debug / interesting classes.
+
+- ScopeTravelSymbol
+- WaterMonster
+- NeckSnapGhostController
+- HauntingGhost
+- HauntedCandle
+- GhostController
+- GhostEffectsController
+- GhostLampController
+- DreamCandle
+- HauntedConnection
+- HauntedEntrance
+- HauntedRoom
+- SimulationController
+- ProbeGolfController
+- TestTemperature
+- TestPhysicsPerformance
+- CollisionDetectionTest
+- TestCameraEasing
+- MovingPlatformTest
+- MoveRotationTest
+- DampedSpringTest
+- AudioStressTest
+- CullSphereTest
+- DeltaAngularVelocityTest
+- EnableDisableMeshColliderTest
+- TestSector
+- TriggerTest
+- TestSphereLauncher
+- TestTagScript
+- TestPlayerAlignment
+- CockpitAttachTest
