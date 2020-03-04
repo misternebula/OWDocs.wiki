@@ -33,3 +33,4 @@ This is a list of unused / debug / interesting classes.
 - CockpitAttachTest
 - BrambleGrower
 - BrambleManager
+- RaftController
