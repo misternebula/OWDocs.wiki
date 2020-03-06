@@ -8,16 +8,16 @@ A class that every major astrological object has.
 - AstroObject `_moon`- Which AstroObject is the moon of this AstroObject.
 - AstroObject `_satellite`- Which AstroObject is the satellite of this AstroObject.
 - Sector `_rootSector` - What is the main sector of this AstroObject.
-- GravityVolume `_gravityVolume` - The GravityVolume component attached to the body. **[REQUIRED]**
-- SandLevelController `_sandLevelController` - The SandLevelController component attached to the body.
+- [GravityVolume](https://github.com/misternebula/OWDocs/wiki/GravityVolume) `_gravityVolume` - The GravityVolume component attached to the body. **[REQUIRED]**
+- [SandLevelController](https://github.com/misternebula/OWDocs/wiki/SandLevelController) `_sandLevelController` - The SandLevelController component attached to the body.
 
 ## Requirements : 
-- Attached GameObject must have a OWRigidBody component.
+- Attached GameObject must have a [OWRigidBody](https://github.com/misternebula/OWDocs/wiki/OWRigidBody) component.
 
 ### On Awake :
 - [Locator.RegisterAstroObject(this)](https://github.com/misternebula/OWDocs/wiki/Locator#void-registerastroobjectastroobject-astroobject)
 
-## OWRigidBody _GetOWRigidBody()_
+## [OWRigidBody](https://github.com/misternebula/OWDocs/wiki/OWRigidBody) _GetOWRigidBody()_
 Returns the OWRigidBody attached to the AstroObject.
 
 ## AstroObject.Type _GetAstroObjectType()_
@@ -41,9 +41,9 @@ Gets the AstroObject that is this AstroObject's satellite.
 
 ## Sector _GetRootSector()_
 
-## GravityVolume _GetGravityVolume()_
+## [GravityVolume](https://github.com/misternebula/OWDocs/wiki/GravityVolume) _GetGravityVolume()_
 
-## SandLevelController _GetSandLevelController()_
+## [SandLevelController](https://github.com/misternebula/OWDocs/wiki/SandLevelController) _GetSandLevelController()_
 
 ## AstroObject.Type _GetType(AstroObject.Name name)_
 Returns the type of the AstroObject based on it's name.
