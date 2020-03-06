@@ -11,6 +11,9 @@ A class that every major astrological object has.
 - GravityVolume `_gravityVolume` - The GravityVolume component attached to the body. **[REQUIRED]**
 - SandLevelController `_sandLevelController` - The SandLevelController component attached to the body.
 
+## Requirements : 
+- Attached GameObject must have a OWRigidBody component.
+
 ### On Awake :
 - [Locator.RegisterAstroObject(this)](https://github.com/misternebula/OWDocs/wiki/Locator#void-registerastroobjectastroobject-astroobject)
 
