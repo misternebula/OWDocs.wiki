@@ -1,6 +1,6 @@
 Controls death.
 
-## [DeathType](https://github.com/misternebula/OWDocs/wiki/DeathType) _GetDeathType()_
+## [DeathType](https://github.com/misternebula/OWDocs/wiki/DeathType-%5BEnum%5D) _GetDeathType()_
 
 ## bool _GetCrackHelmetOnDeath()_
 
@@ -12,7 +12,7 @@ Controls death.
 
 ## float _GetImpactDeathSpeed()_
 
-## void _KillPlayer([DeathType](https://github.com/misternebula/OWDocs/wiki/DeathType) deathType)_
+## void _KillPlayer([DeathType](https://github.com/misternebula/OWDocs/wiki/DeathType-%5BEnum%5D) deathType)_
 Kills the player in the way given.
 
 ## void _SetImpactDeathSpeed()_
