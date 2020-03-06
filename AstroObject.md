@@ -11,7 +11,7 @@ A class that every major astrological object has.
 - [GravityVolume](https://github.com/misternebula/OWDocs/wiki/GravityVolume) `_gravityVolume` - The GravityVolume component attached to the body. **[REQUIRED]**
 - [SandLevelController](https://github.com/misternebula/OWDocs/wiki/SandLevelController) `_sandLevelController` - The SandLevelController component attached to the body.
 
-## Requirements : 
+### Requirements : 
 - Attached GameObject must have a [OWRigidBody](https://github.com/misternebula/OWDocs/wiki/OWRigidBody) component.
 
 ### On Awake :
