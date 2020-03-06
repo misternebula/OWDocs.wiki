@@ -1,5 +1,16 @@
 A class that every major astrological object has.
 
+### Serialized fields :
+- AstroObject.Type `_type` - Type of the AstroObject. **[REQUIRED]**
+- AstroObject.Name `_name` - Name of the AstroObject. **[REQUIRED]**
+- string `_customName` - Custom string name of the AstroObject.
+- AstroObject `_primaryBody` - Which AstroObject this AstroObject moves around. **[REQUIRED]**
+- AstroObject `_moon`- Which AstroObject is the moon of this AstroObject.
+- AstroObject `_satellite`- Which AstroObject is the satellite of this AstroObject.
+- Sector `_rootSector` - What is the main sector of this AstroObject.
+- GravityVolume `_gravityVolume` - The GravityVolume component attached to the body. **[REQUIRED]**
+- SandLevelController `_sandLevelController` - The SandLevelController component attached to the body.
+
 ### On Awake :
 - [Locator.RegisterAstroObject(this)](https://github.com/misternebula/OWDocs/wiki/Locator#void-registerastroobjectastroobject-astroobject)
 
