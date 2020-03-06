@@ -39,7 +39,7 @@ Gets the AstroObject that is this AstroObject's moon.
 ## AstroObject _GetSatellite()_
 Gets the AstroObject that is this AstroObject's satellite.
 
-## Sector _GetRootSector()_
+## [Sector](https://github.com/misternebula/OWDocs/wiki/Sector) _GetRootSector()_
 
 ## [GravityVolume](https://github.com/misternebula/OWDocs/wiki/GravityVolume) _GetGravityVolume()_
 
